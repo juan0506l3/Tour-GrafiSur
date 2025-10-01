@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recorridos Turísticos · ExplorAR</title>
+  <meta name="description" content="Página de recorridos turísticos — reserva y agendamiento de rutas para turistas." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AS</div>
+        <div>
+          <div style="font-weight:700">ExplorArte</div>
+          <div style="font-size:13px;color:var(--muted)">Recorridos turísticos sobre graffiti</div>
+        </div>
+      </div>
+      <nav aria-label="Menú principal">
+        <a href="#">Inicio</a>
+        <a href="#rutas">Rutas</a>
+        <a href="#contacto">Contacto</a>
+        <button class="btn secondary" onclick="openBooking()">Agendar ruta</button>
+        <button class="btn" onclick="login()">Iniciar sesión</button>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Descubre rutas inolvidables</h1>
+        <p class="lead">Explora ciudades, parajes naturales y experiencias culturales diseñadas para turistas. Reserva tu visita en segundos.</p>
+        <div class="cta">
+          <button class="btn" onclick="openBooking(null)">Agendar ruta</button>
+          <a href="#rutas" style="margin-left:12px;color:var(--accent);text-decoration:none;font-weight:600">Ver rutas →</a>
+        </div>
+
+        <div style="margin-top:18px">
+          <h3 style="margin:0 0 8px">¿Por qué elegirnos?</h3>
+          <ul style="margin:0;padding-left:18px;color:var(--muted)">
+            <li>Guías locales expertos.</li>
+            <li>Grupos reducidos y seguros.</li>
+            <li>Reservas flexibles y confirmación instantánea.</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h3 style="margin-top:0">Reserva rápida</h3>
+        <p class="meta">¿Tienes fecha en mente? Usa el formulario para guardar tu plaza.</p>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <button class="btn" onclick="openBooking('Ruta panorámica')">Agendar Ruta panorámica</button>
+          <button class="btn secondary" onclick="openBooking('Tour histórico')">Agendar Tour histórico</button>
+        </div>
+      </aside>
+    </section>
+
+    <section id="rutas">
+      <h2 style="margin-top:26px">Rutas disponibles</h2>
+      <div class="routes">
+        <article class="route">
+          <h3>Ruta panorámica</h3>
+          <div class="meta">Duración: 3 horas · Nivel: fácil</div>
+          <p>Recorrido por los miradores y puntos emblemáticos de la ciudad, ideal para fotos y panorámicas.</p>
+          <button class="btn" onclick="openBooking('Ruta panorámica')">Agendar ruta</button>
+        </article>
+
+        <article class="route">
+          <h3>Tour histórico</h3>
+          <div class="meta">Duración: 2.5 horas · Nivel: fácil</div>
+          <p>Paseo guiado por el centro histórico con visitas a museos y plazas antiguas.</p>
+          <button class="btn" onclick="openBooking('Tour histórico')">Agendar ruta</button>
+        </article>
+
+        <article class="route">
+          <h3>Aventura natural</h3>
+          <div class="meta">Duración: 5 horas · Nivel: intermedio</div>
+          <p>Excursión a senderos y miradores naturales, incluye guía y refrigerio.</p>
+          <button class="btn" onclick="openBooking('Aventura natural')">Agendar ruta</button>
+        </article>
+      </div>
+    </section>
+
+    <footer id="contacto">
+      <p>© 2025 ExplorAR · Contacto: info@explorar.example</p>
+    </footer>
+  </div>
+
+  <!-- Modal: Agendamiento -->
+  <div id="modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal" role="document">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h2 id="modalTitle">Agendar ruta</h2>
+        <button class="close" aria-label="Cerrar" onclick="closeBooking()">X</button>
+      </div>
+
+      <form id="bookingForm" onsubmit="handleBooking(event)">
+        <div class="field">
+          <label for="name">Nombre completo</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="field">
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <div class="field" style="flex:1">
+            <label for="date">Fecha</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+          <div class="field" style="width:120px">
+            <label for="people">Personas</label>
+            <input id="people" name="people" type="number" min="1" value="1" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="route">Seleccionar ruta</label>
+          <select id="route" name="route" required>
+            <option value="">-- Elige una ruta --</option>
+            <option>Ruta panorámica</option>
+            <option>Tour histórico</option>
+            <option>Aventura natural</option>
+          </select>
+        </div>
+
+        <div style="display:flex;gap:8px;align-items:center">
+          <button class="btn" type="submit">Enviar agendamiento</button>
+          <button type="button" class="btn secondary" onclick="closeBooking()">Cancelar</button>
+        </div>
+
+        <div id="success" class="success" role="status">¡Tu reserva ha sido enviada! Te confirmaremos por correo.</div>
+      </form>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
