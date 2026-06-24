@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="../assets/Register.css">
+  <title>Registro</title>
+</head>
+<body>
+  <h1>Registro</h1>
+
+  <form action="#" method="post" novalidate>
+    <!-- Correo electrónico -->
+    <div>
+      <label for="email">Correo electrónico:</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="tu@ejemplo.com"
+        required
+        aria-required="true"
+      />
+    </div>
+
+    <!-- Nombre completo -->
+    <div>
+      <label for="fullname">Nombre completo:</label>
+      <input
+        type="text"
+        id="fullname"
+        name="fullname"
+        placeholder="Juan Pérez"
+        required
+        aria-required="true"
+      />
+    </div>
+
+    <!-- Teléfono -->
+    <div>
+      <label for="phone">Teléfono:</label>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="+57 300 000 0000"
+        pattern="^[0-9+\-\s()]{7,20}$"
+        required
+        aria-required="true"
+      />
+      <small>Formato aceptado: números, espacios, +, - y paréntesis.</small>
+    </div>
+
+    <!-- País de procedencia -->
+    <div>
+      <label for="country">País de procedencia:</label>
+      <input
+        type="text"
+        id="country"
+        name="country"
+        placeholder="Colombia"
+        required
+        aria-required="true"
+      />
+    </div>
+
+    <!-- Botón -->
+    <div>
+      <button type="submit">Registrarse</button>
+    </div>
+  </form>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crear Ruta Turística</title>
+  <link rel="stylesheet" href="../assets/form_crear_ruta.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Crear nueva ruta turística</h1>
+      <p>Llena el siguiente formulario para registrar una nueva ruta en el sistema.</p>
+    </header>
+
+    <form id="formCrearRuta">
+
+      <!-- Nombre -->
+      <div class="form-group">
+        <label for="nombreRuta">Nombre de la ruta</label>
+        <input type="text" id="nombreRuta" name="nombreRuta" required>
+      </div>
+
+      <!-- Descripción -->
+      <div class="form-group">
+        <label for="descripcionRuta">Descripción</label>
+        <textarea id="descripcionRuta" name="descripcionRuta" rows="4" required></textarea>
+      </div>
+
+      <!-- Duración -->
+      <div class="form-group">
+        <label for="duracion">Duración (en horas)</label>
+        <input type="number" id="duracion" name="duracion" min="1" required>
+      </div>
+
+      <!-- Nivel -->
+      <div class="form-group">
+        <label for="nivel">Nivel de dificultad</label>
+        <select id="nivel" name="nivel" required>
+          <option value="">Seleccione</option>
+          <option value="Fácil">Fácil</option>
+          <option value="Intermedio">Intermedio</option>
+          <option value="Difícil">Difícil</option>
+        </select>
+      </div>
+
+      <!-- Punto de inicio -->
+      <div class="form-group">
+        <label for="puntoInicio">Punto de inicio</label>
+        <input type="text" id="puntoInicio" name="puntoInicio" required>
+      </div>
+
+      <!-- Precio -->
+      <div class="form-group">
+        <label for="precio">Precio (COP)</label>
+        <input type="number" id="precio" name="precio" min="0" required>
+      </div>
+
+      <!-- Fecha -->
+      <div class="form-group">
+        <label>Fechas disponibles</label>
+
+        <!-- Contenedor donde aparecerán las fechas -->
+        <div id="fechas-container">
+            <input type="date" class="fecha-item">
+        </div>
+
+        <!-- Botón para agregar más inputs -->
+        <button type="button" id="btnAgregarFecha" class="btn" style="margin-top: 10px;">
+            + Agregar fecha
+        </button>
+      </div>
+
+      <!-- Imágenes -->
+      <div class="form-group">
+        <label>Imágenes de la ruta</label>
+        <div id="dropZone" class="drop-zone">
+          <p>Arrastra tus imágenes aquí o haz clic para seleccionar</p>
+          <input type="file" id="fileInput" name="imagenes" multiple accept="image/*" hidden>
+        </div>
+        <div id="previewImgs" class="preview-container"></div>
+      </div>
+
+      <!-- Botón -->
+      <button type="submit" class="btn">Crear ruta</button>
+
+    </form>
+  </div>
+
+    <script src="../scripts/form_crear_ruta.js"></script>
+</body>
+</html>

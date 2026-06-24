@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recorridos Turísticos · Tour GraffiSur</title>
+  <meta name="description" content="Página de recorridos turísticos — reserva y agendamiento de rutas para turistas." />
+  <link rel="stylesheet" href="../assets/index.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+    <div class="brand">
+
+      <!-- LOGO -->
+      <img src="../assets/img/logo.png" alt="Logo GraffiSur" class="logo-img">
+
+      <!-- TEXTO -->
+      <div>
+        <div class="logo">Organizacion El Arte es la Solucion</div>
+        <div style="font-weight:700">Tour GraffiSur</div>
+        <div style="font-size:13px;color:var(--muted)">
+          Recorridos turísticos sobre graffiti
+        </div>
+      </div>
+
+    </div>
+      <div class="buttons">
+        <nav aria-label="Menú principal">
+          <a href="#contacto" class="nav-btn">Contacto</a>
+          <a href="admin.html" id="btnAdminPanel" class="nav-btn">Panel Admin</a>
+          <a href="admin_home.html" id="btnAdminHome" class="nav-btn">Panel blog</a>
+          <a href="form_crear_ruta.html" id="btnCrearRuta" class="nav-btn">Crear ruta</a>
+          <a href="#rutas" class="nav-btn">Rutas</a>
+          <a href="form_reservas.html" class="nav-btn">Agendar ruta</a>
+          <a href="Registro.html" class="nav-btn">Registro</a>
+          <a href="Login.html" class="nav-btn">Inicio Sesión</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="banner">
+      <div class="banner-carousel" id="bannerContainer">
+
+        <!-- Slides dinámicos (JS) -->
+        <div class="banner-slide active">
+          <img src="../assets/img/banner1.jpg" alt="">
+          <div class="banner-text">
+            <h2>Cargando...</h2>
+            <p>Espera un momento</p>
+          </div>
+        </div>
+
+        <!-- Botones -->
+        <button class="banner-btn prev">&#10094;</button>
+        <button class="banner-btn next">&#10095;</button>
+
+      </div>
+    </section>
+
+    <section id="blog">
+      <h2>Noticias y novedades</h2>
+
+      <div id="postsContainer" class="posts-grid">
+        <p>Cargando publicaciones...</p>
+      </div>
+    </section>
+
+    <!-- Sección de rutas -->
+    <section id="rutas">
+      <h2 style="margin-top:26px">Rutas disponibles</h2>
+      <div class="routes" id="rutasContainer">
+        <!-- Las rutas se cargarán aquí dinámicamente -->
+        <p>Cargando rutas...</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+      <p>© 2025 Tour GraffiSur · Contacto: info@tour-grafisur.example</p>
+    </footer>
+  </div>
+
+  <!-- Script -->
+  <script src="../scripts/index.js"></script>
+  <script src="../scripts/index_carr.js"></script>
+  <script src="../scripts/index_post.js"></script>
+</body>
+</html>

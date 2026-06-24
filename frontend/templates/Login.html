@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/Login.css">
+    <title>Login</title>
+</head>
+<body>
+
+    <div class="login-container">
+        <h2>Iniciar Sesión</h2>
+
+        <form id="loginForm">
+
+            <!-- Correo -->
+            <label for="email">Correo electrónico:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <!-- Contraseña -->
+            <label for="password">Contraseña:</label><br>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <!-- Botón -->
+            <button type="submit">Ingresar</button>
+        </form>
+        
+        <div class="extra">
+            ¿No tienes cuenta? <a href="/registro.html">Regístrate</a>
+        </div>
+    </div>
+
+    <script>
+document.getElementById("loginForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const correo = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+
+    const res = await fetch("/api/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ correo, password })
+    });
+
+    const data = await res.json();
+
+    if (!res.ok) {
+        alert(data.mensaje);
+        return;
+    }
+
+    // Guardar la sesión
+    localStorage.setItem("usuario", JSON.stringify(data.usuario));
+
+    alert("Login exitoso");
+
+    // Redirigir a index
+    window.location.href = "/";
+});
+</script>
+
+</body>
+</html>

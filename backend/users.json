@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nombre": "Super Admin",
+    "correo": "admin@tour.com",
+    "password": "1234",
+    "role": "superadmin"
+  },
+  {
+    "id": 2,
+    "nombre": "Carlos Gómez",
+    "correo": "carlos@tour.com",
+    "password": "abcd",
+    "role": "usuario"
+  }
+]

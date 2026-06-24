@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "titulo": "las lomas noticia",
+    "descripcion": "Curabitur pretium tincidunt lacus. gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate jjj. Donec lobortis risus a elit. Etiam tempor. Ut ullamcorper, ligula eu tempor congue, eros est euismod turpis, id tincidunt sapien risus a quam. Maecenas fermentum consequat mi.",
+    "tipo": "evento",
+    "activo": true,
+    "img": "post_1781930484369.PNG",
+    "fecha": "2026-06-20T04:41:24.371Z"
+  },
+  {
+    "id": 2,
+    "titulo": "ros maria",
+    "descripcion": "Donec ac pede ac magna vulputate hendrerit. Mauris sit amet magna. Mauris ac erat. Ut non dolo. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue.",
+    "tipo": "anuncio",
+    "activo": false,
+    "img": "post_1781930519618.PNG",
+    "fecha": "2026-06-20T04:41:59.619Z"
+  },
+  {
+    "id": 3,
+    "titulo": "ras",
+    "descripcion": "Fusce id velit ut tortor varius aliquam. Nullam eget nisl. Aliquam ac risus. Cras varius. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; In ac dui quis mi consectetuer lacinia. Nam pretium turpis et arcu. Duis arcu tortor, suscipit eget, imperdiet nec, imperdiet iaculis, ipsum. Sed aliquam ultrices mauris. Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris.",
+    "tipo": "promo",
+    "activo": false,
+    "img": "post_1781930613943.PNG",
+    "fecha": "2026-06-20T04:43:33.944Z"
+  },
+  {
+    "id": 4,
+    "titulo": "rio negro",
+    "descripcion": "proximamente",
+    "tipo": "anuncio",
+    "activo": true,
+    "img": "post_1782330141398.png",
+    "fecha": "2026-06-24T19:42:21.402Z"
+  }
+]

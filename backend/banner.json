@@ -1,0 +1,16 @@
+[
+  {
+    "id": 2,
+    "titulo": "TROS",
+    "descripcion": "traca",
+    "img": "banner_1781930653595-826273922.PNG",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "titulo": "somos confianza",
+    "descripcion": "para pasarlo bien en familia",
+    "img": "banner_1782329978162-48693345.png",
+    "activo": true
+  }
+]

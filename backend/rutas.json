@@ -1,0 +1,37 @@
+[
+  {
+    "id": 2,
+    "nombre": "caracas",
+    "descripcion": "para pasarlo bien",
+    "duracion": "43",
+    "nivel": "Intermedio",
+    "puntoInicio": "los andes",
+    "precio": "45",
+    "FechaIn": [
+      "2026-06-25",
+      "2026-06-26"
+    ],
+    "imagenes": [
+      "ruta_1782230623702-508971855.PNG",
+      "ruta_1782230623703-532495900.PNG",
+      "ruta_1782230623704-128253957.PNG"
+    ],
+    "inscritos": []
+  },
+  {
+    "id": 4,
+    "nombre": "colombia",
+    "descripcion": "fgyfdxtgy",
+    "duracion": "76",
+    "nivel": "Fácil",
+    "puntoInicio": "los andes",
+    "precio": "67",
+    "FechaIn": [
+      "2026-06-26"
+    ],
+    "imagenes": [
+      "ruta_1782232181986-848984666.PNG"
+    ],
+    "inscritos": []
+  }
+]

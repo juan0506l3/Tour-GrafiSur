@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel de Administrador</title>
+    <link rel="stylesheet" href="../assets/admin.css">
+</head>
+<body>
+
+    <h1>Panel del Administrador</h1>
+    <p>Gestione las rutas turísticas y revise inscripciones.</p>
+
+    <!-- 📌 CONTENEDOR DE RUTAS -->
+    <h2>Rutas Registradas</h2>
+    <div id="lista-rutas-admin" class="contenedor-admin">
+        <!-- Rutas cargadas por JS -->
+    </div>
+
+    <!-- 📌 CONTENEDOR DE INSCRIPCIONES -->
+    <h2>Inscripciones</h2>
+    <div id="lista-inscripciones-admin" class="contenedor-inscripciones">
+        <!-- Inscripciones por JS -->
+    </div>
+
+    <!-- 📌 MODAL PARA EDITAR RUTA -->
+    <div id="modal-editar" class="modal oculto">
+        <div class="modal-contenido">
+            <h3>Editar Ruta</h3>
+
+            <label>Nombre:</label>
+            <input type="text" id="edit-nombre">
+
+            <label>Descripción:</label>
+            <input type="text" id="edit-descripcion">
+
+            <label>Duración (Horas):</label>
+            <input type="number" id="edit-duracion">
+
+            <label>Nivel:</label>
+            <select id="edit-nivel">
+                <option value="Fácil">Fácil</option>
+                <option value="Intermedio">Intermedio</option>
+                <option value="Difícil">Difícil</option>
+            </select>
+
+            <label>Punto de inicio:</label>
+            <input type="text" id="edit-puntoInicio">
+
+            <label>Precio:</label>
+            <input type="number" id="edit-precio">
+
+            <label>Fechas disponibles (separadas por coma):</label>
+            <input type="text" id="edit-fechas">
+
+            <button id="btn-guardar-edicion">Guardar Cambios</button>
+            <button onclick="cerrarModal()">Cancelar</button>
+        </div>
+    </div>
+
+    <script src="../scripts/admin.js"></script>
+</body>
+</html>

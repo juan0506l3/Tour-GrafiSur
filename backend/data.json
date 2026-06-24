@@ -1,0 +1,92 @@
+[
+  {
+    "nombre": "carlos",
+    "correo": "carlos@gmail.com",
+    "ruta": 1,
+    "fecha": "2025-12-20"
+  },
+  {
+    "nombre": "juan jose barrera",
+    "correo": "juan@cardona",
+    "ruta": 2,
+    "fecha": "2025-12-25"
+  },
+  {
+    "nombre": "miguel",
+    "correo": "miguel@gmail.com",
+    "ruta": 2,
+    "fecha": "2025-12-25"
+  },
+  {
+    "nombre": "tulio",
+    "correo": "tulio@gmail.com",
+    "ruta": 3,
+    "fecha": "2025-12-12"
+  },
+  {
+    "nombre": "jabana",
+    "correo": "jabana@tu",
+    "ruta": 4,
+    "fecha": "2025-12-19"
+  },
+  {
+    "nombre": "carlos",
+    "correo": "carlos@gmail.com",
+    "ruta": 3,
+    "fecha": "2025-12-13"
+  },
+  {
+    "nombre": "juan jose barrera",
+    "correo": "juan@cardona",
+    "ruta": 2,
+    "fecha": "2025-12-25"
+  },
+  {
+    "nombre": "tulio",
+    "correo": "tulio@gmail.com",
+    "ruta": 2,
+    "fecha": "2025-12-25"
+  },
+  {
+    "nombre": "carlos",
+    "correo": "carlos@gmail.com",
+    "ruta": 3,
+    "fecha": "2025-12-13"
+  },
+  {
+    "nombre": "tulio",
+    "correo": "tulio@gmail.com",
+    "ruta": 6,
+    "fecha": "2025-12-18"
+  },
+  {
+    "nombre": "carlos",
+    "correo": "carlos@gmail.com",
+    "ruta": 6,
+    "fecha": "2025-12-15"
+  },
+  {
+    "nombre": "carlos",
+    "correo": "carlos@gmail.com",
+    "ruta": 4,
+    "fecha": "2025-12-19"
+  },
+  {
+    "nombre": "carlos",
+    "correo": "carlos@gmail.com",
+    "ruta": 5,
+    "fecha": "2025-12-13"
+  },
+  {
+    "nombre": "carlos",
+    "correo": "carlos@gmail.com",
+    "ruta": 2,
+    "fecha": "2025-12-25"
+  },
+  {
+    "nombre": "Pepito",
+    "correo": "pepito@gmail.com",
+    "ruta": 6,
+    "fecha": "2026-06-20"
+  }
+]

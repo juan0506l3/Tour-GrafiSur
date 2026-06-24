@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hacer una Reserva - ExplorArte</title>
+  <link rel="stylesheet" href="../assets/Form_Reservas.css">
+</head>
+<body>
+
+  <div class="reserva-container">
+
+    <h2>Formulario de Reserva</h2>
+
+    <form id="formReserva">
+      <label>Nombre:</label>
+      <input type="text" id="nombre" required><br><br>
+
+      <label>Correo:</label>
+      <input type="email" id="correo" required><br><br>
+
+      <label for="ruta">Ruta turística:</label>
+      <select id="ruta" name="ruta" required>
+          <option value="">Cargando rutas...</option>
+      </select>
+
+      <label for="fecha">Fecha disponible:</label>
+      <select id="fecha" name="fecha" required>
+        <option value="">Seleccione una fecha</option>
+      </select>
+      <br><br>
+
+      <button type="submit">Reservar</button>
+    </form>
+  </div>
+
+  <script src="../scripts/reservas.js" ></script>
+  <script src="../scripts/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Editor de Página Principal</title>
+  <link rel="stylesheet" href="../assets/admin_home.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+    <header class="header">
+      <h1>Editor de Página Principal</h1>
+      <p>Gestiona el contenido del banner y personaliza el home.</p>
+    </header>
+
+    <!-- =========================
+          GESTIÓN DEL BANNER
+    ========================== -->
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Banner Principal</h2>
+        <button id="btnNuevoBanner" class="btn-primary">+ Nuevo Slide</button>
+      </div>
+
+      <div id="lista-banners" class="grid-banners">
+        <!-- JS -->
+      </div>
+    </section>
+
+    <!-- =========================
+          GESTIÓN DE TARJETAS
+    ========================== -->
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Contenido del Home</h2>
+        <button id="btnNuevoPost" class="btn-primary">+ Nuevo Post</button>
+      </div>
+
+      <div id="lista-posts" class="grid-posts">
+        <!-- JS -->
+      </div>
+    </section>
+
+  </div>
+
+  <!-- =========================
+        MODAL CREAR / EDITAR
+  ========================== -->
+  <div id="modal-banner" class="modal oculto">
+    <div class="modal-content">
+
+      <h3>Slide del Banner</h3>
+
+      <div class="form-group">
+        <label>Título</label>
+        <input type="text" id="banner-titulo">
+      </div>
+
+      <div class="form-group">
+        <label>Descripción</label>
+        <input type="text" id="banner-desc">
+      </div>
+
+      <!-- Imagen -->
+      <div class="form-group">
+        <label>Imagen</label>
+
+        <div id="dropBanner" class="drop-zone">
+          <p>Arrastra imagen o haz clic</p>
+          <input type="file" id="inputBanner" name="imagen" accept="image/*" hidden>
+        </div>
+
+        <div id="previewBanner" class="preview-banner"></div>
+      </div>
+
+      <!-- Activo -->
+      <div class="form-group checkbox">
+        <label>
+          <input type="checkbox" id="banner-activo"> Activo
+        </label>
+      </div>
+
+      <div class="modal-actions">
+        <button id="guardarBanner" class="btn-primary">Guardar</button>
+        <button onclick="cerrarModal()" class="btn-secondary">Cancelar</button>
+      </div>
+
+    </div>
+  </div>
+
+  <div id="modal-post" class="modal oculto">
+    <div class="modal-content">
+
+      <h3>Nuevo Post</h3>
+
+      <div class="form-group">
+        <label>Título</label>
+        <input type="text" id="post-titulo">
+      </div>
+
+      <div class="form-group">
+        <label>Descripción</label>
+        <textarea id="post-desc"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Tipo</label>
+        <select id="post-tipo">
+          <option value="promo">Promoción</option>
+          <option value="evento">Evento</option>
+          <option value="anuncio">Anuncio</option>
+          <option value="noticia">Noticia</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Imagen</label>
+        <input type="file" id="post-img">
+      </div>
+
+      <div class="form-group checkbox">
+        <label>
+          <input type="checkbox" id="post-activo"> Activo
+        </label>
+      </div>
+
+      <div class="modal-actions">
+        <button id="guardarPost" class="btn-primary">Guardar</button>
+        <button onclick="cerrarModalPost()" class="btn-secondary">Cancelar</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="../scripts/admin_home.js"></script>
+</body>
+</html>
